@@ -26,9 +26,9 @@ CREATE TABLE `members` (
 
 INSERT INTO `members`
 VALUES
-('john','{bcrypt}$2a$10$qeS0HEh7urweMojsnwNAR.vcXJeXR1UcMRZ2WcGQl9YeuspUdgF.q',1),
-('mary','{bcrypt}$2a$10$qeS0HEh7urweMojsnwNAR.vcXJeXR1UcMRZ2WcGQl9YeuspUdgF.q',1),
-('susan','{bcrypt}$2a$10$qeS0HEh7urweMojsnwNAR.vcXJeXR1UcMRZ2WcGQl9YeuspUdgF.q',1);
+('john','{bcrypt}$2a$12$KNf7TDlwxI7mTmHJreU8t.JsPvrar5TpyOqRSCyaJKndAJb1jIn5.',1),
+('mary','{bcrypt}$2a$12$KNf7TDlwxI7mTmHJreU8t.JsPvrar5TpyOqRSCyaJKndAJb1jIn5.',1),
+('susan','{bcrypt}$2a$12$KNf7TDlwxI7mTmHJreU8t.JsPvrar5TpyOqRSCyaJKndAJb1jIn5.',1);
 
 
 --
